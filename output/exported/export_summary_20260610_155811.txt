@@ -1,0 +1,24 @@
+智慧海洋数据导出摘要
+========================================
+生成时间: 2026-06-10 15:58:11
+输入文件: ./output/merged/merged_data_20260610_154801.csv
+导出格式: all
+导出记录数: 552
+潮位范围: -∞ ~ +∞ m
+水温范围: 20.0 ~ +∞ ℃
+盐度范围: 30.0 ~ +∞ PSU
+
+字段列表:
+  - timestamp
+  - station_id
+  - station_name
+  - water_level
+  - water_temperature
+  - salinity
+  - wind_speed
+  - wind_direction
+  - air_temperature
+  - air_pressure
+  - wave_height
+  - wave_period
+  - source_file

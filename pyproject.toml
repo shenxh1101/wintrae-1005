@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-ocean-cli"
+version = "1.0.0"
+description = "智慧海洋命令行工具 - 海洋观测站运维数据批量整理"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+]
+
+[project.scripts]
+ocean = "ocean_cli.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["ocean_cli*"]
